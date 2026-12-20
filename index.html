@@ -1,0 +1,1292 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مكتب المستشار إسلام الدكروري | المحاماة والاستشارات القانونية</title>
+  <meta name="description" content="مكتب المستشار إسلام الدكروري للمحاماة والاستشارات القانونية في المقطم، القاهرة. خدمات في القضايا الجنائية والمدنية والأحوال الشخصية ومجلس الدولة وتأسيس الشركات.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#0a1f33">
+  <link rel="canonical" href="https://eldakrory-law-site.vercel.app/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="مكتب المستشار إسلام الدكروري">
+  <meta property="og:description" content="للمحاماة والاستشارات القانونية – المقطم، القاهرة">
+  <meta property="og:image" content="https://eldakrory-law-site-final.vercel.app/logo.jpeg">
+  <meta property="og:locale" content="ar_EG">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --navy: #0a1f33;
+      --navy-light: #12324d;
+      --navy-soft: #1a3f5c;
+      --gold: #c9a227;
+      --gold-light: #e0c56a;
+      --gold-dark: #a8841a;
+      --white: #ffffff;
+      --off-white: #f5f7fa;
+      --muted: #8ba0b5;
+      --text: #e8eef4;
+      --card-bg: rgba(255, 255, 255, 0.04);
+      --border: rgba(201, 162, 39, 0.18);
+      --shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
+      --radius: 16px;
+      --transition: 0.3s ease;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Cairo", Tahoma, Arial, sans-serif;
+      background: var(--navy);
+      color: var(--text);
+      line-height: 1.8;
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+      transition: var(--transition);
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .container {
+      width: min(1140px, 92%);
+      margin: 0 auto;
+    }
+
+    /* ========== HEADER ========== */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(10, 31, 51, 0.95);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 0;
+      gap: 20px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .brand img {
+      width: 58px;
+      height: 58px;
+      object-fit: contain;
+      border-radius: 50%;
+      border: 2px solid var(--gold);
+      background: var(--navy-light);
+    }
+
+    .brand-text h1 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--white);
+      line-height: 1.3;
+    }
+
+    .brand-text span {
+      font-size: 0.82rem;
+      color: var(--gold);
+      font-weight: 500;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--muted);
+      position: relative;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--gold-light);
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      bottom: -4px;
+      right: 0;
+      width: 0;
+      height: 2px;
+      background: var(--gold);
+      transition: width 0.3s ease;
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .nav-cta {
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      color: var(--navy) !important;
+      font-weight: 700;
+      padding: 10px 22px;
+      border-radius: 50px;
+      font-size: 0.9rem;
+      box-shadow: 0 4px 15px rgba(201, 162, 39, 0.3);
+    }
+
+    .nav-cta:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(201, 162, 39, 0.45);
+    }
+
+    .nav-cta::after {
+      display: none !important;
+    }
+
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 8px;
+    }
+
+    .menu-toggle span {
+      display: block;
+      width: 26px;
+      height: 2.5px;
+      background: var(--gold);
+      margin: 6px 0;
+      border-radius: 2px;
+      transition: var(--transition);
+    }
+
+    /* ========== HERO ========== */
+    .hero {
+      padding: 80px 0 90px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: -20%;
+      left: -10%;
+      width: 500px;
+      height: 500px;
+      background: radial-gradient(circle, rgba(201, 162, 39, 0.08) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 50px;
+      align-items: center;
+    }
+
+    .hero-content .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(201, 162, 39, 0.12);
+      border: 1px solid var(--border);
+      color: var(--gold-light);
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 6px 16px;
+      border-radius: 50px;
+      margin-bottom: 22px;
+    }
+
+    .hero-content h2 {
+      font-size: clamp(1.9rem, 4vw, 2.7rem);
+      font-weight: 800;
+      color: var(--white);
+      line-height: 1.35;
+      margin-bottom: 18px;
+    }
+
+    .hero-content h2 span {
+      color: var(--gold);
+    }
+
+    .hero-content p {
+      font-size: 1.08rem;
+      color: var(--muted);
+      max-width: 520px;
+      margin-bottom: 32px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 28px;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      transition: var(--transition);
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      color: var(--navy);
+      box-shadow: 0 6px 20px rgba(201, 162, 39, 0.3);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 28px rgba(201, 162, 39, 0.4);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--gold-light);
+      border: 1.5px solid var(--gold);
+    }
+
+    .btn-outline:hover {
+      background: rgba(201, 162, 39, 0.1);
+      transform: translateY(-2px);
+    }
+
+    .hero-image {
+      position: relative;
+    }
+
+    .hero-image-frame {
+      position: relative;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+    }
+
+    .hero-image-frame img {
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+      aspect-ratio: 16/10;
+    }
+
+    .hero-image-accent {
+      position: absolute;
+      bottom: -12px;
+      right: -12px;
+      width: 100%;
+      height: 100%;
+      border: 2px solid var(--gold);
+      border-radius: 20px;
+      z-index: -1;
+      opacity: 0.4;
+    }
+
+    /* ========== ABOUT ========== */
+    .section {
+      padding: 90px 0;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .section-header .label {
+      display: inline-block;
+      color: var(--gold);
+      font-size: 0.9rem;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      margin-bottom: 10px;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.7rem, 3.5vw, 2.3rem);
+      font-weight: 800;
+      color: var(--white);
+      margin-bottom: 14px;
+    }
+
+    .section-header .divider {
+      width: 60px;
+      height: 3px;
+      background: linear-gradient(90deg, var(--gold), transparent);
+      margin: 0 auto 18px;
+      border-radius: 2px;
+    }
+
+    .section-header p {
+      color: var(--muted);
+      max-width: 580px;
+      margin: 0 auto;
+      font-size: 1.05rem;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .about-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 36px;
+      box-shadow: var(--shadow);
+    }
+
+    .about-card h3 {
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--white);
+      margin-bottom: 16px;
+    }
+
+    .about-card p {
+      color: var(--muted);
+      margin-bottom: 14px;
+      font-size: 1rem;
+    }
+
+    .about-features {
+      display: grid;
+      gap: 16px;
+    }
+
+    .feature-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 20px;
+      transition: var(--transition);
+    }
+
+    .feature-item:hover {
+      border-color: var(--gold);
+      background: rgba(201, 162, 39, 0.06);
+    }
+
+    .feature-icon {
+      width: 42px;
+      height: 42px;
+      min-width: 42px;
+      background: rgba(201, 162, 39, 0.15);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--gold);
+      font-size: 1.2rem;
+      font-weight: 700;
+    }
+
+    .feature-item h4 {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--white);
+      margin-bottom: 4px;
+    }
+
+    .feature-item p {
+      font-size: 0.9rem;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    /* ========== SERVICES ========== */
+    .services {
+      background: linear-gradient(180deg, var(--navy) 0%, var(--navy-light) 50%, var(--navy) 100%);
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .service-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 32px 26px;
+      transition: var(--transition);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .service-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 80px;
+      height: 80px;
+      background: radial-gradient(circle at top right, rgba(201, 162, 39, 0.12), transparent 70%);
+      pointer-events: none;
+    }
+
+    .service-card:hover {
+      transform: translateY(-6px);
+      border-color: rgba(201, 162, 39, 0.4);
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.3);
+    }
+
+    .service-num {
+      font-size: 2.2rem;
+      font-weight: 800;
+      color: rgba(201, 162, 39, 0.25);
+      line-height: 1;
+      margin-bottom: 14px;
+    }
+
+    .service-card h3 {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--white);
+      margin-bottom: 12px;
+    }
+
+    .service-card p {
+      color: var(--muted);
+      font-size: 0.95rem;
+      line-height: 1.7;
+    }
+
+    /* ========== CONTACT + BOOKING ========== */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 32px;
+      align-items: start;
+    }
+
+    .contact-info {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 36px;
+    }
+
+    .contact-info h3 {
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--white);
+      margin-bottom: 24px;
+    }
+
+    .contact-item {
+      display: flex;
+      gap: 16px;
+      margin-bottom: 22px;
+      align-items: flex-start;
+    }
+
+    .contact-item:last-of-type {
+      margin-bottom: 0;
+    }
+
+    .contact-icon {
+      width: 44px;
+      height: 44px;
+      min-width: 44px;
+      background: rgba(201, 162, 39, 0.12);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--gold);
+      font-size: 1.15rem;
+    }
+
+    .contact-item strong {
+      display: block;
+      color: var(--white);
+      font-weight: 600;
+      margin-bottom: 2px;
+      font-size: 0.95rem;
+    }
+
+    .contact-item span,
+    .contact-item a {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .contact-item a:hover {
+      color: var(--gold-light);
+    }
+
+    .contact-side-actions {
+      margin-top: 28px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .contact-side-actions .btn {
+      width: 100%;
+    }
+
+    .social-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      color: var(--gold-light);
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .social-link:hover {
+      color: var(--gold);
+    }
+
+    /* Booking Form */
+    .booking-form-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 36px;
+      box-shadow: var(--shadow);
+    }
+
+    .booking-form-card h3 {
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--white);
+      margin-bottom: 8px;
+    }
+
+    .booking-form-card .form-desc {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 26px;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .form-group.full {
+      grid-column: 1 / -1;
+    }
+
+    .form-group label {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--white);
+    }
+
+    .form-group label .req {
+      color: var(--gold);
+      margin-right: 2px;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1px solid rgba(201, 162, 39, 0.25);
+      background: rgba(10, 31, 51, 0.6);
+      color: var(--white);
+      font-family: inherit;
+      font-size: 0.95rem;
+      transition: var(--transition);
+      outline: none;
+    }
+
+    .form-group input::placeholder,
+    .form-group textarea::placeholder {
+      color: rgba(139, 160, 181, 0.7);
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 3px rgba(201, 162, 39, 0.15);
+    }
+
+    .form-group select {
+      cursor: pointer;
+      appearance: none;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='%23c9a227' d='M1 1l5 5 5-5'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: left 14px center;
+      padding-left: 36px;
+    }
+
+    .form-group select option {
+      background: var(--navy-light);
+      color: var(--white);
+    }
+
+    .form-group textarea {
+      resize: vertical;
+      min-height: 100px;
+    }
+
+    .form-submit {
+      margin-top: 10px;
+      grid-column: 1 / -1;
+    }
+
+    .form-submit .btn {
+      width: 100%;
+      padding: 14px 28px;
+      font-size: 1rem;
+    }
+
+    .form-note {
+      grid-column: 1 / -1;
+      font-size: 0.82rem;
+      color: var(--muted);
+      text-align: center;
+      margin-top: 6px;
+    }
+
+    .form-success {
+      display: none;
+      text-align: center;
+      padding: 30px 20px;
+    }
+
+    .form-success.show {
+      display: block;
+    }
+
+    .form-success .icon {
+      font-size: 2.5rem;
+      margin-bottom: 12px;
+    }
+
+    .form-success h4 {
+      color: var(--white);
+      font-size: 1.2rem;
+      margin-bottom: 8px;
+    }
+
+    .form-success p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    /* ========== FOOTER ========== */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 0;
+      text-align: center;
+    }
+
+    footer p {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    /* ========== MOBILE CTA ========== */
+    .mobile-cta {
+      display: none;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      padding: 12px 16px;
+      background: rgba(10, 31, 51, 0.97);
+      border-top: 1px solid var(--border);
+      z-index: 99;
+      backdrop-filter: blur(10px);
+    }
+
+    .mobile-cta .btn {
+      width: 100%;
+      padding: 14px;
+    }
+
+    /* ========== RESPONSIVE ========== */
+    @media (max-width: 980px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+
+      .hero-image {
+        order: -1;
+        max-width: 480px;
+        margin: 0 auto;
+      }
+
+      .about-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 720px) {
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: rgba(10, 31, 51, 0.98);
+        flex-direction: column;
+        padding: 20px;
+        gap: 16px;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .brand-text h1 {
+        font-size: 1rem;
+      }
+
+      .brand-text span {
+        font-size: 0.75rem;
+      }
+
+      .brand img {
+        width: 48px;
+        height: 48px;
+      }
+
+      .hero {
+        padding: 50px 0 60px;
+      }
+
+      .section {
+        padding: 60px 0;
+      }
+
+      .services-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .about-card,
+      .contact-info,
+      .booking-form-card {
+        padding: 26px;
+      }
+
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .mobile-cta {
+        display: block;
+      }
+
+      body {
+        padding-bottom: 76px;
+      }
+    }
+
+    @media (max-width: 420px) {
+      .hero-actions {
+        flex-direction: column;
+      }
+
+      .btn {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <nav class="nav">
+        <a href="#" class="brand">
+          <img src="logo.jpeg" alt="شعار مكتب المستشار إسلام الدكروري" width="58" height="58">
+          <div class="brand-text">
+            <h1>مكتب المستشار إسلام الدكروري</h1>
+            <span>للمحاماة والاستشارات القانونية</span>
+          </div>
+        </a>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home">الرئيسية</a></li>
+          <li><a href="#about">عن المكتب</a></li>
+          <li><a href="#services">الخدمات</a></li>
+          <li><a href="#contact">تواصل معنا</a></li>
+          <li><a href="#booking" class="nav-cta">حجز موعد</a></li>
+        </ul>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="القائمة">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <div class="badge">محاماة • استشارات • ثقة</div>
+            <h2>نقدم لك <span>التمثيل القانوني</span> باحترافية وثقة</h2>
+            <p>
+              مكتب المستشار إسلام الدكروري في المقطم – القاهرة، يقدّم خدمات قانونية متخصصة
+              في القضايا الجنائية والمدنية والأحوال الشخصية ومجلس الدولة وتأسيس الشركات،
+              مع دراسة مستقلة لكل حالة.
+            </p>
+            <div class="hero-actions">
+              <a href="#booking" class="btn btn-primary">احجز موعد استشارة</a>
+              <a href="#services" class="btn btn-outline">تعرّف على خدماتنا</a>
+            </div>
+          </div>
+
+          <div class="hero-image">
+            <div class="hero-image-frame">
+              <img src="portrait.jpeg" alt="المستشار إسلام الدكروري" width="760" height="404" loading="eager">
+            </div>
+            <div class="hero-image-accent"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="label">من نحن</span>
+          <h2>عن المكتب</h2>
+          <div class="divider"></div>
+          <p>نلتزم بتقديم خدمات قانونية دقيقة وشفافة، مع الاهتمام الكامل بمصلحة الموكل.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card">
+            <h3>خبرتنا في خدمتك</h3>
+            <p>
+              يعمل مكتب المستشار إسلام الدكروري على تقديم التمثيل القانوني والاستشارات
+              في مختلف المجالات، مع دراسة مستقلة لكل قضية وفق مستنداتها وظروفها الخاصة.
+            </p>
+            <p>
+              نؤمن بأن العدالة تبدأ بفهم صحيح للوقائع، وصياغة استراتيجية قانونية واضحة
+              تناسب كل حالة على حدة.
+            </p>
+          </div>
+
+          <div class="about-features">
+            <div class="feature-item">
+              <div class="feature-icon">١</div>
+              <div>
+                <h4>دراسة دقيقة</h4>
+                <p>تحليل شامل للمستندات والوقائع قبل اتخاذ أي إجراء.</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon">٢</div>
+              <div>
+                <h4>شفافية كاملة</h4>
+                <p>توضيح الخيارات والإجراءات الممكنة بوضوح للموكل.</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon">٣</div>
+              <div>
+                <h4>متابعة مستمرة</h4>
+                <p>متابعة الإجراءات والتطورات حتى انتهاء القضية.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section-header">
+          <span class="label">خدماتنا</span>
+          <h2>مجالات الممارسة القانونية</h2>
+          <div class="divider"></div>
+          <p>نغطي مجموعة واسعة من الخدمات القانونية لتلبية احتياجات الأفراد والشركات.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-num">01</div>
+            <h3>القضايا الجنائية</h3>
+            <p>الدفاع والمتابعة القانونية في القضايا الجنائية وإجراءات التحقيق والمحاكمة أمام الجهات المختصة.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-num">02</div>
+            <h3>القضايا المدنية والعقود</h3>
+            <p>المنازعات المدنية وصياغة ومراجعة العقود والالتزامات القانونية وحماية الحقوق المدنية.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-num">03</div>
+            <h3>الأحوال الشخصية</h3>
+            <p>المسائل الأسرية ودعاوى الأحوال الشخصية وفقًا لأحكام القانون المصري.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-num">04</div>
+            <h3>مجلس الدولة</h3>
+            <p>الدعاوى والمنازعات الإدارية والطعون أمام مجلس الدولة والجهات الإدارية.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-num">05</div>
+            <h3>تأسيس الشركات</h3>
+            <p>إجراءات تأسيس الشركات ومراجعة المستندات والإجراءات المرتبطة بالنشاط التجاري.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-num">06</div>
+            <h3>الاستشارات القانونية</h3>
+            <p>دراسة الاستفسارات القانونية وتوضيح الخيارات والإجراءات الممكنة بشكل واضح ومباشر.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact + Booking -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="label">تواصل معنا</span>
+          <h2>احجز موعدك أو تواصل معنا</h2>
+          <div class="divider"></div>
+          <p>املأ النموذج لحجز موعد استشارة، أو تواصل مباشرة عبر الهاتف أو واتساب.</p>
+        </div>
+
+        <div class="contact-grid" id="booking">
+          <!-- Contact Info -->
+          <div class="contact-info">
+            <h3>بيانات التواصل</h3>
+
+            <div class="contact-item">
+              <div class="contact-icon">📍</div>
+              <div>
+                <strong>العنوان</strong>
+                <span>جمهورية مصر العربية – القاهرة – المقطم، الهضبة الوسطى، أمام كلية صيدلة</span>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">📞</div>
+              <div>
+                <strong>الهاتف</strong>
+                <span>
+                  <a href="tel:+201113744140" dir="ltr">01113744140</a>
+                  &nbsp;–&nbsp;
+                  <a href="tel:+201287887775" dir="ltr">01287887775</a>
+                </span>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">✉️</div>
+              <div>
+                <strong>البريد الإلكتروني</strong>
+                <a href="mailto:dakrorylawfirm@gmail.com">dakrorylawfirm@gmail.com</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">🕒</div>
+              <div>
+                <strong>مواعيد العمل</strong>
+                <span>السبت – الخميس، من 9:00 صباحًا إلى 11:30 مساءً</span>
+              </div>
+            </div>
+
+            <div class="contact-side-actions">
+              <a href="https://wa.me/201113744140?text=%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A9%20%D9%82%D8%A7%D9%86%D9%88%D9%86%D9%8A%D8%A9" class="btn btn-primary" target="_blank" rel="noopener">
+                تواصل مباشرة عبر واتساب
+              </a>
+              <a href="https://www.facebook.com/Lawfirmandandconsulting" class="social-link" target="_blank" rel="noopener">
+                صفحة المكتب على فيسبوك ←
+              </a>
+            </div>
+          </div>
+
+          <!-- Booking Form -->
+          <div class="booking-form-card">
+            <div id="formWrapper">
+              <h3>نموذج حجز موعد</h3>
+              <p class="form-desc">املأ البيانات التالية وسنقوم بالتواصل معك لتأكيد الموعد.</p>
+
+              <form id="bookingForm" novalidate>
+                <div class="form-grid">
+                  <div class="form-group">
+                    <label for="fullName">الاسم الكامل <span class="req">*</span></label>
+                    <input type="text" id="fullName" name="fullName" placeholder="أدخل اسمك الكامل" required autocomplete="name">
+                  </div>
+
+                  <div class="form-group">
+                    <label for="phone">رقم الهاتف <span class="req">*</span></label>
+                    <input type="tel" id="phone" name="phone" placeholder="01xxxxxxxxx" required dir="ltr" autocomplete="tel">
+                  </div>
+
+                  <div class="form-group">
+                    <label for="service">نوع الاستشارة <span class="req">*</span></label>
+                    <select id="service" name="service" required>
+                      <option value="" disabled selected>اختر نوع الخدمة</option>
+                      <option value="القضايا الجنائية">القضايا الجنائية</option>
+                      <option value="القضايا المدنية والعقود">القضايا المدنية والعقود</option>
+                      <option value="الأحوال الشخصية">الأحوال الشخصية</option>
+                      <option value="مجلس الدولة">مجلس الدولة</option>
+                      <option value="تأسيس الشركات">تأسيس الشركات</option>
+                      <option value="استشارة قانونية عامة">استشارة قانونية عامة</option>
+                      <option value="أخرى">أخرى</option>
+                    </select>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="preferredDate">التاريخ المفضل <span class="req">*</span></label>
+                    <input type="date" id="preferredDate" name="preferredDate" required>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="preferredTime">الوقت المفضل</label>
+                    <select id="preferredTime" name="preferredTime">
+                      <option value="">اختر الوقت (اختياري)</option>
+                      <option value="صباحاً (9–12)">صباحاً (9–12)</option>
+                      <option value="ظهراً (12–3)">ظهراً (12–3)</option>
+                      <option value="عصراً (3–6)">عصراً (3–6)</option>
+                      <option value="مساءً (6–9)">مساءً (6–9)</option>
+                      <option value="ليلاً (9–11:30)">ليلاً (9–11:30)</option>
+                    </select>
+                  </div>
+
+                  <div class="form-group full">
+                    <label for="notes">تفاصيل إضافية أو ملاحظات</label>
+                    <textarea id="notes" name="notes" placeholder="اكتب باختصار موضوع الاستشارة أو أي ملاحظات..." rows="3"></textarea>
+                  </div>
+
+                  <div class="form-submit">
+                    <button type="submit" class="btn btn-primary">إرسال طلب الحجز عبر واتساب</button>
+                  </div>
+                  <p class="form-note">سيتم فتح واتساب برسالة جاهزة تحتوي على بياناتك لتأكيد الموعد.</p>
+                </div>
+              </form>
+            </div>
+
+            <div class="form-success" id="formSuccess">
+              <div class="icon">✓</div>
+              <h4>تم تجهيز طلبك</h4>
+              <p>سيتم فتح واتساب الآن. أرسل الرسالة لتأكيد حجز الموعد.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>© 2026 جميع الحقوق محفوظة | مكتب المستشار إسلام الدكروري</p>
+    </div>
+  </footer>
+
+  <!-- Mobile sticky CTA -->
+  <div class="mobile-cta">
+    <a href="#booking" class="btn btn-primary">احجز موعد استشارة</a>
+  </div>
+
+  <!-- Supabase -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script>
+    const SUPABASE_URL = 'https://luspyniqixfzppfalvwx.supabase.co';
+    const SUPABASE_ANON_KEY = 'sb_publishable_GGeYioB9T3WvE8Mt-unCiQ_pTuycke0';
+    const supabase = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+  </script>
+
+  <script>
+    // Mobile menu toggle
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+    });
+
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+      });
+    });
+
+    // Set minimum date to today
+    const dateInput = document.getElementById('preferredDate');
+    if (dateInput) {
+      const today = new Date().toISOString().split('T')[0];
+      dateInput.setAttribute('min', today);
+    }
+
+    // Booking form → Supabase + WhatsApp
+    const bookingForm = document.getElementById('bookingForm');
+    const formWrapper = document.getElementById('formWrapper');
+    const formSuccess = document.getElementById('formSuccess');
+
+    bookingForm.addEventListener('submit', async function (e) {
+      e.preventDefault();
+
+      const name = document.getElementById('fullName').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const service = document.getElementById('service').value;
+      const date = document.getElementById('preferredDate').value;
+      const time = document.getElementById('preferredTime').value;
+      const notes = document.getElementById('notes').value.trim();
+
+      if (!name || !phone || !service || !date) {
+        alert('يرجى ملء جميع الحقول المطلوبة (*)');
+        return;
+      }
+
+      const submitBtn = bookingForm.querySelector('button[type="submit"]');
+      const originalText = submitBtn.textContent;
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'جاري الحفظ...';
+
+      try {
+        // حفظ في قاعدة البيانات
+        const { data, error } = await supabase
+          .from('appointments')
+          .insert([{
+            full_name: name,
+            phone: phone,
+            service: service,
+            preferred_date: date,
+            preferred_time: time || null,
+            notes: notes || null,
+            status: 'pending'
+          }])
+          .select();
+
+        if (error) throw error;
+
+        // تجهيز رسالة واتساب
+        let formattedDate = date;
+        try {
+          const d = new Date(date + 'T00:00:00');
+          formattedDate = d.toLocaleDateString('ar-EG', {
+            weekday: 'long',
+            year: 'numeric',
+            month: 'long',
+            day: 'numeric'
+          });
+        } catch (err) {}
+
+        let message = `السلام عليكم،\n\nأرغب في حجز موعد استشارة قانونية.\n\n`;
+        message += `👤 الاسم: ${name}\n`;
+        message += `📱 الهاتف: ${phone}\n`;
+        message += `⚖️ نوع الاستشارة: ${service}\n`;
+        message += `📅 التاريخ المفضل: ${formattedDate}\n`;
+        if (time) message += `🕒 الوقت المفضل: ${time}\n`;
+        if (notes) message += `\n📝 ملاحظات:\n${notes}\n`;
+        message += `\nشكرًا لكم.`;
+
+        const waUrl = `https://wa.me/201113744140?text=${encodeURIComponent(message)}`;
+
+        formWrapper.style.display = 'none';
+        formSuccess.classList.add('show');
+        formSuccess.querySelector('p').textContent = 'تم تسجيل طلبك بنجاح. سيتم فتح واتساب لتأكيد الموعد.';
+
+        setTimeout(() => {
+          window.open(waUrl, '_blank');
+        }, 600);
+
+        setTimeout(() => {
+          formSuccess.classList.remove('show');
+          formWrapper.style.display = 'block';
+          bookingForm.reset();
+          submitBtn.disabled = false;
+          submitBtn.textContent = originalText;
+        }, 10000);
+
+      } catch (err) {
+        console.error(err);
+        alert('حدث خطأ أثناء حفظ الموعد. يرجى المحاولة مرة أخرى أو التواصل عبر واتساب.');
+        submitBtn.disabled = false;
+        submitBtn.textContent = originalText;
+      }
+    });
+  </script>
+</body>
+</html>
