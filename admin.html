@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>إدارة المواعيد | مكتب المستشار إسلام الدكروري</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <style>
+    :root {
+      --navy: #0a1f33;
+      --gold: #c9a227;
+      --gold-light: #e0c56a;
+      --muted: #8ba0b5;
+      --white: #f7f8fb;
+      --card: rgba(255,255,255,0.05);
+      --border: rgba(201,162,39,0.2);
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: "Cairo", sans-serif;
+      background: var(--navy);
+      color: var(--white);
+      margin: 0;
+      padding: 20px;
+      line-height: 1.6;
+    }
+    .container { max-width: 1200px; margin: 0 auto; }
+    h1 { font-size: 1.6rem; margin-bottom: 8px; }
+    .subtitle { color: var(--muted); margin-bottom: 24px; }
+    .login-box, .panel {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+      max-width: 420px;
+      margin: 40px auto;
+    }
+    .panel { max-width: 100%; }
+    input, select, button {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: rgba(10,31,51,0.7);
+      color: white;
+      font-family: inherit;
+      font-size: 1rem;
+      margin-bottom: 12px;
+    }
+    button {
+      background: linear-gradient(135deg, var(--gold), #a8841a);
+      color: var(--navy);
+      font-weight: 700;
+      border: none;
+      cursor: pointer;
+    }
+    button:hover { opacity: 0.9; }
+    .filters {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+    .filters select, .filters input { width: auto; min-width: 180px; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--card);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    th, td {
+      padding: 12px 14px;
+      text-align: right;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.92rem;
+    }
+    th { background: rgba(201,162,39,0.1); color: var(--gold-light); }
+    .status-pending { color: #f0d477; }
+    .status-confirmed { color: #4ade80; }
+    .status-cancelled { color: #f87171; }
+    .actions button {
+      width: auto;
+      padding: 6px 12px;
+      font-size: 0.85rem;
+      margin: 2px;
+    }
+    .btn-confirm { background: #166534; color: white; }
+    .btn-cancel { background: #991b1b; color: white; }
+    .hidden { display: none; }
+    .stats {
+      display: flex;
+      gap: 16px;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+    }
+    .stat {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 20px;
+      min-width: 140px;
+    }
+    .stat strong { display: block; font-size: 1.4rem; color: var(--gold); }
+    .logout { float: left; width: auto; padding: 8px 16px; background: #334155; }
+    @media (max-width: 700px) {
+      table { font-size: 0.82rem; }
+      th, td { padding: 8px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Login -->
+    <div id="loginBox" class="login-box">
+      <h1>دخول الإدارة</h1>
+      <p class="subtitle">أدخل كلمة المرور للوصول إلى المواعيد</p>
+      <input type="password" id="adminPass" placeholder="كلمة المرور" autocomplete="current-password">
+      <button onclick="login()">دخول</button>
+      <p id="loginError" style="color:#f87171; font-size:0.9rem; display:none;">كلمة المرور غير صحيحة</p>
+    </div>
+
+    <!-- Dashboard -->
+    <div id="dashboard" class="hidden">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+        <div>
+          <h1>إدارة المواعيد</h1>
+          <p class="subtitle">مكتب المستشار إسلام الدكروري</p>
+        </div>
+        <button class="logout" onclick="logout()">خروج</button>
+      </div>
+
+      <div class="stats" id="stats"></div>
+
+      <div class="filters">
+        <select id="filterStatus" onchange="loadAppointments()">
+          <option value="">كل الحالات</option>
+          <option value="pending">قيد الانتظار</option>
+          <option value="confirmed">مؤكد</option>
+          <option value="cancelled">ملغي</option>
+        </select>
+        <input type="date" id="filterDate" onchange="loadAppointments()">
+        <button onclick="loadAppointments()">تحديث</button>
+      </div>
+
+      <div style="overflow-x:auto;">
+        <table>
+          <thead>
+            <tr>
+              <th>التاريخ</th>
+              <th>الاسم</th>
+              <th>الهاتف</th>
+              <th>الخدمة</th>
+              <th>الوقت</th>
+              <th>الحالة</th>
+              <th>ملاحظات</th>
+              <th>إجراءات</th>
+            </tr>
+          </thead>
+          <tbody id="appointmentsBody"></tbody>
+        </table>
+      </div>
+      <p id="emptyMsg" style="text-align:center; color:var(--muted); margin-top:30px; display:none;">لا توجد مواعيد</p>
+    </div>
+  </div>
+
+  <script>
+    const SUPABASE_URL = 'https://luspyniqixfzppfalvwx.supabase.co';
+    const SUPABASE_ANON_KEY = 'sb_publishable_GGeYioB9T3WvE8Mt-unCiQ_pTuycke0';
+    const supabase = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+
+    // كلمة المرور البسيطة (غيّرها لاحقاً)
+    const ADMIN_PASSWORD = 'dakrory2026';
+
+    function login() {
+      const pass = document.getElementById('adminPass').value;
+      if (pass === ADMIN_PASSWORD) {
+        document.getElementById('loginBox').classList.add('hidden');
+        document.getElementById('dashboard').classList.remove('hidden');
+        loadAppointments();
+      } else {
+        document.getElementById('loginError').style.display = 'block';
+      }
+    }
+
+    function logout() {
+      document.getElementById('dashboard').classList.add('hidden');
+      document.getElementById('loginBox').classList.remove('hidden');
+      document.getElementById('adminPass').value = '';
+    }
+
+    async function loadAppointments() {
+      const status = document.getElementById('filterStatus').value;
+      const date = document.getElementById('filterDate').value;
+
+      let query = supabase.from('appointments').select('*').order('preferred_date', { ascending: true }).order('created_at', { ascending: false });
+
+      if (status) query = query.eq('status', status);
+      if (date) query = query.eq('preferred_date', date);
+
+      const { data, error } = await query;
+
+      if (error) {
+        console.error(error);
+        alert('خطأ في تحميل المواعيد. تأكد من تشغيل الـ Schema في Supabase.');
+        return;
+      }
+
+      renderAppointments(data || []);
+      updateStats(data || []);
+    }
+
+    function updateStats(list) {
+      const pending = list.filter(a => a.status === 'pending').length;
+      const confirmed = list.filter(a => a.status === 'confirmed').length;
+      const cancelled = list.filter(a => a.status === 'cancelled').length;
+      document.getElementById('stats').innerHTML = `
+        <div class="stat"><strong>${list.length}</strong>إجمالي</div>
+        <div class="stat"><strong>${pending}</strong>قيد الانتظار</div>
+        <div class="stat"><strong>${confirmed}</strong>مؤكد</div>
+        <div class="stat"><strong>${cancelled}</strong>ملغي</div>
+      `;
+    }
+
+    function renderAppointments(list) {
+      const tbody = document.getElementById('appointmentsBody');
+      const empty = document.getElementById('emptyMsg');
+      tbody.innerHTML = '';
+
+      if (list.length === 0) {
+        empty.style.display = 'block';
+        return;
+      }
+      empty.style.display = 'none';
+
+      list.forEach(a => {
+        const dateStr = a.preferred_date ? new Date(a.preferred_date + 'T00:00:00').toLocaleDateString('ar-EG') : '—';
+        const tr = document.createElement('tr');
+        tr.innerHTML = `
+          <td>${dateStr}</td>
+          <td>${a.full_name}</td>
+          <td dir="ltr">${a.phone}</td>
+          <td>${a.service}</td>
+          <td>${a.preferred_time || '—'}</td>
+          <td class="status-${a.status}">${statusLabel(a.status)}</td>
+          <td>${a.notes ? a.notes.substring(0, 40) + (a.notes.length > 40 ? '...' : '') : '—'}</td>
+          <td class="actions">
+            ${a.status !== 'confirmed' ? `<button class="btn-confirm" onclick="updateStatus('${a.id}', 'confirmed')">تأكيد</button>` : ''}
+            ${a.status !== 'cancelled' ? `<button class="btn-cancel" onclick="updateStatus('${a.id}', 'cancelled')">إلغاء</button>` : ''}
+          </td>
+        `;
+        tbody.appendChild(tr);
+      });
+    }
+
+    function statusLabel(s) {
+      return { pending: 'قيد الانتظار', confirmed: 'مؤكد', cancelled: 'ملغي' }[s] || s;
+    }
+
+    async function updateStatus(id, newStatus) {
+      const { error } = await supabase
+        .from('appointments')
+        .update({ status: newStatus })
+        .eq('id', id);
+
+      if (error) {
+        alert('فشل التحديث');
+        console.error(error);
+        return;
+      }
+      loadAppointments();
+    }
+
+    // Enter key on password
+    document.getElementById('adminPass').addEventListener('keydown', e => {
+      if (e.key === 'Enter') login();
+    });
+  </script>
+</body>
+</html>
